@@ -15,8 +15,8 @@ export class HeaderComponent implements OnInit {
   ngOnInit(): void {
   }
 
-  navigateRoute(primaryUrl: any){
-    this.router.navigate(["/", { outlets: { primary: [primaryUrl] }}])
+  navigateRoute(primaryUrl: string): Promise<boolean> {
+    return this.router.navigateByUrl(`/${primaryUrl}`);
   }
 
 }

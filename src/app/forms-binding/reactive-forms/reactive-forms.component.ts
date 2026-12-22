@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { UntypedFormControl } from '@angular/forms';  // type -1
 import { UntypedFormBuilder , UntypedFormGroup, Validators } from '@angular/forms';  // type -2
 
@@ -8,6 +8,7 @@ import { FormArray } from '@angular/forms';  // type -3
     selector: 'app-reactive-forms',
     templateUrl: './reactive-forms.component.html',
     styleUrls: ['./reactive-forms.component.less'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class ReactiveFormsComponent implements OnInit {

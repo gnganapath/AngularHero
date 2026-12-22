@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { ajax } from 'rxjs/ajax';
 import { map } from 'rxjs/operators'
 
@@ -6,6 +6,7 @@ import { map } from 'rxjs/operators'
     selector: 'app-rxjs-http',
     templateUrl: './rxjs-http.component.html',
     styleUrls: ['./rxjs-http.component.less'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class RxjsHttpComponent implements OnInit {

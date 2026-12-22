@@ -2,7 +2,7 @@ import { TestBed } from '@angular/core/testing';
 import { provideHttpClientTesting } from '@angular/common/http/testing';
 
 import { HttpServiceService } from './http-service.service';
-import { provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
+import { provideHttpClient, withInterceptorsFromDi, withXhr } from '@angular/common/http';
 
 describe('HttpServiceService', () => {
   let service: HttpServiceService;
@@ -10,7 +10,7 @@ describe('HttpServiceService', () => {
   beforeEach(() => {
     TestBed.configureTestingModule({
     imports: [],
-    providers: [HttpServiceService, provideHttpClient(withInterceptorsFromDi()), provideHttpClientTesting()]
+    providers: [HttpServiceService, provideHttpClient(withXhr(), withInterceptorsFromDi()), provideHttpClientTesting()]
 });
     service = TestBed.inject(HttpServiceService);
   });

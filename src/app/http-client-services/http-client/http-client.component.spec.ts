@@ -3,7 +3,7 @@ import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { HttpServiceService } from '../http-service.service';
 
 import { HttpClientComponent } from './http-client.component';
-import { provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
+import { provideHttpClient, withInterceptorsFromDi, withXhr } from '@angular/common/http';
 
 describe('HttpClientComponent', () => {
   let component: HttpClientComponent;
@@ -13,7 +13,7 @@ describe('HttpClientComponent', () => {
     await TestBed.configureTestingModule({
     declarations: [HttpClientComponent],
     imports: [],
-    providers: [HttpServiceService, provideHttpClient(withInterceptorsFromDi()), provideHttpClientTesting()]
+    providers: [HttpServiceService, provideHttpClient(withXhr(), withInterceptorsFromDi()), provideHttpClientTesting()]
 })
     .compileComponents();
   });

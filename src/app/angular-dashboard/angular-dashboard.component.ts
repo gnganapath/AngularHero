@@ -1,9 +1,10 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
     selector: 'app-angular-dashboard',
     templateUrl: './angular-dashboard.component.html',
     styleUrls: ['./angular-dashboard.component.less'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class AngularDashboardComponent implements OnInit {

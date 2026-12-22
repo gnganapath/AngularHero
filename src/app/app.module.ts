@@ -5,7 +5,7 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { LayoutComponentModule } from './layout-component/layout-component.module';
 import { AppComponent } from './app.component';
-import { HttpClient, provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
+import { HttpClient, provideHttpClient, withInterceptorsFromDi, withXhr } from '@angular/common/http';
 import { AppRoutingModule } from './app-routing.module';
 // import { InternationalizationModule } from './internationalization/internationalization.module';
 // import { TranslateHttpLoader } from '@ngx-translate/http-loader';
@@ -30,5 +30,5 @@ import { AppRoutingModule } from './app-routing.module';
         BrowserAnimationsModule,
         FormsModule,
         ReactiveFormsModule,
-        AppRoutingModule], providers: [provideHttpClient(withInterceptorsFromDi())] })
+        AppRoutingModule], providers: [provideHttpClient(withXhr(), withInterceptorsFromDi())] })
 export class AppModule { }

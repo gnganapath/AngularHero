@@ -1,4 +1,4 @@
-import {  AfterViewInit,  Component,  ElementRef,  HostListener,  Input,  OnChanges,  SimpleChanges,  ViewChild} from '@angular/core';
+import { AfterViewInit, Component, ElementRef, HostListener, Input, OnChanges, SimpleChanges, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import * as d3 from 'd3';
 import {ScaleBand} from 'd3';
 
@@ -6,6 +6,7 @@ import {ScaleBand} from 'd3';
     selector: 'app-d3chart',
     templateUrl: './d3chart.component.html',
     styleUrls: ['./d3chart.component.less'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class D3chartComponent implements AfterViewInit, OnChanges {

@@ -1,10 +1,11 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { HttpServiceService } from '../http-service.service';
 
 @Component({
     selector: 'app-http-client',
     templateUrl: './http-client.component.html',
     styleUrls: ['./http-client.component.less'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class HttpClientComponent implements OnInit {

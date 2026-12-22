@@ -1,8 +1,12 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { Router } from '@angular/router';
 import { RouterTestingModule } from '@angular/router/testing';
+import { Component } from '@angular/core';
 
 import { LeftmenuComponent } from './leftmenu.component';
+
+@Component({ template: '' })
+class TestRouteComponent {}
 
 describe('LeftmenuComponent', () => {
   let component: LeftmenuComponent;
@@ -11,7 +15,12 @@ describe('LeftmenuComponent', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       declarations: [LeftmenuComponent],
-      imports: [RouterTestingModule],
+      imports: [
+        TestRouteComponent,
+        RouterTestingModule.withRoutes([
+          { path: 'angular-intro', component: TestRouteComponent }
+        ])
+      ],
     })
     .compileComponents();
   });
@@ -26,12 +35,14 @@ describe('LeftmenuComponent', () => {
     expect(component).toBeTruthy();
   });
 
-  it('navigates to the requested primary route', async () => {
+  it('navigates when a sidebar router link is clicked', async () => {
     const router = TestBed.inject(Router);
-    spyOn(router, 'navigateByUrl').and.returnValue(Promise.resolve(true));
+    const link: HTMLAnchorElement =
+      fixture.nativeElement.querySelector('a[routerLink="/angular-intro"]');
 
-    await component.navigateRoute('angular-intro');
+    link.click();
+    await fixture.whenStable();
 
-    expect(router.navigateByUrl).toHaveBeenCalledWith('/angular-intro');
+    expect(router.url).toBe('/angular-intro');
   });
 });

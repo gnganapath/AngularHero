@@ -1,5 +1,4 @@
 import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
-import { Router } from '@angular/router';
 
 @Component({
     selector: 'app-leftmenu',
@@ -10,12 +9,8 @@ import { Router } from '@angular/router';
 })
 export class LeftmenuComponent implements OnInit {
 
-  constructor(private router: Router) { }
+  constructor() { }
 
   ngOnInit(): void {
-  }
-
-  navigateRoute(primaryUrl: string): Promise<boolean> {
-    return this.router.navigateByUrl(`/${primaryUrl}`);
   }
 }

@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { FormsModule } from '@angular/forms';
 
 import { TemplateFormsComponent } from './template-forms.component';
 
@@ -8,7 +9,8 @@ describe('TemplateFormsComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ TemplateFormsComponent ]
+      declarations: [TemplateFormsComponent],
+      imports: [FormsModule],
     })
     .compileComponents();
   });

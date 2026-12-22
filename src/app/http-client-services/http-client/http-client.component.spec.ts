@@ -1,4 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { HttpClientTestingModule } from '@angular/common/http/testing';
+import { HttpServiceService } from '../http-service.service';
 
 import { HttpClientComponent } from './http-client.component';
 
@@ -8,7 +10,9 @@ describe('HttpClientComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ HttpClientComponent ]
+      declarations: [HttpClientComponent],
+      imports: [HttpClientTestingModule],
+      providers: [HttpServiceService],
     })
     .compileComponents();
   });

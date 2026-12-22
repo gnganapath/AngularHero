@@ -68,6 +68,36 @@ describe('AppRoutingModule', () => {
     }
   });
 
+  it('navigates when a module-components topic link is clicked', async () => {
+    const harness = await RouterTestingHarness.create();
+    await harness.navigateByUrl('/modules-components');
+
+    const routes = [
+      ['module', 'App module - 5 parts'],
+      ['lazyloading', 'Feature modules / lazy modules'],
+      ['eagerload', 'Eager components'],
+      ['components', 'Nested and sibling components'],
+      ['lifecycle', 'Component lifecycle methods']
+    ];
+
+    for (const [path, title] of routes) {
+      const link = harness.fixture.nativeElement.querySelector(
+        `a[routerLink="/modules-components/${path}"]`
+      ) as HTMLAnchorElement;
+      expect(link).toBeTruthy();
+
+      link.click();
+      await harness.fixture.whenStable();
+      harness.fixture.detectChanges();
+
+      expect(TestBed.inject(Router).url).toBe(`/modules-components/${path}`);
+      expect(
+        harness.fixture.debugElement.query(By.directive(RouteTopicComponent))
+          .nativeElement.textContent
+      ).toContain(title);
+    }
+  });
+
   it('activates existing nested component routes', async () => {
     const harness = await RouterTestingHarness.create();
     const componentRoutes = [

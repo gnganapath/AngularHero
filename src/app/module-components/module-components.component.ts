@@ -1,9 +1,10 @@
 import { Component, OnInit } from '@angular/core';
 import {DomSanitizer, SafeHtml} from '@angular/platform-browser';
 @Component({
-  selector: 'app-module-components',
-  templateUrl: './module-components.component.html',
-  styleUrls: ['./module-components.component.less']
+    selector: 'app-module-components',
+    templateUrl: './module-components.component.html',
+    styleUrls: ['./module-components.component.less'],
+    standalone: false
 })
 export class ModuleComponentsComponent implements OnInit {
 

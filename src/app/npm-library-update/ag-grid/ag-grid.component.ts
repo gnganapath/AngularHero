@@ -1,9 +1,10 @@
 import { Component, OnInit } from '@angular/core';
 
 @Component({
-  selector: 'app-ag-grid',
-  templateUrl: './ag-grid.component.html',
-  styleUrls: ['./ag-grid.component.less']
+    selector: 'app-ag-grid',
+    templateUrl: './ag-grid.component.html',
+    styleUrls: ['./ag-grid.component.less'],
+    standalone: false
 })
 export class AgGridComponent implements OnInit {
 

@@ -3,9 +3,10 @@ import * as d3 from 'd3';
 import {ScaleBand} from 'd3';
 
 @Component({
-  selector: 'app-d3chart',
-  templateUrl: './d3chart.component.html',
-  styleUrls: ['./d3chart.component.less']
+    selector: 'app-d3chart',
+    templateUrl: './d3chart.component.html',
+    styleUrls: ['./d3chart.component.less'],
+    standalone: false
 })
 export class D3chartComponent implements AfterViewInit, OnChanges {
 

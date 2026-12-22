@@ -1,9 +1,10 @@
 import { Component, OnInit } from '@angular/core';
 import * as Highcharts from 'highcharts';
 @Component({
-  selector: 'app-highchart',
-  templateUrl: './highchart.component.html',
-  styleUrls: ['./highchart.component.less']
+    selector: 'app-highchart',
+    templateUrl: './highchart.component.html',
+    styleUrls: ['./highchart.component.less'],
+    standalone: false
 })
 export class HighchartComponent implements OnInit {
 

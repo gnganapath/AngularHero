@@ -2,9 +2,10 @@ import { Component, OnInit } from '@angular/core';
 
 
 @Component({
-  selector: 'app-http-client-services',
-  templateUrl: './http-client-services.component.html',
-  styleUrls: ['./http-client-services.component.less']
+    selector: 'app-http-client-services',
+    templateUrl: './http-client-services.component.html',
+    styleUrls: ['./http-client-services.component.less'],
+    standalone: false
 })
 export class HttpClientServicesComponent implements OnInit {
 

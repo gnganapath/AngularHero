@@ -1,9 +1,10 @@
 import { Component, OnInit } from '@angular/core';
 
 @Component({
-  selector: 'app-angular-dashboard',
-  templateUrl: './angular-dashboard.component.html',
-  styleUrls: ['./angular-dashboard.component.less']
+    selector: 'app-angular-dashboard',
+    templateUrl: './angular-dashboard.component.html',
+    styleUrls: ['./angular-dashboard.component.less'],
+    standalone: false
 })
 export class AngularDashboardComponent implements OnInit {
 

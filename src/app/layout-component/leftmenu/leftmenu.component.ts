@@ -2,9 +2,10 @@ import { Component, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
 
 @Component({
-  selector: 'app-leftmenu',
-  templateUrl: './leftmenu.component.html',
-  styleUrls: ['./leftmenu.component.less']
+    selector: 'app-leftmenu',
+    templateUrl: './leftmenu.component.html',
+    styleUrls: ['./leftmenu.component.less'],
+    standalone: false
 })
 export class LeftmenuComponent implements OnInit {
 

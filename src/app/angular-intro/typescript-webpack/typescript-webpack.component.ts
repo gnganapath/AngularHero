@@ -1,9 +1,10 @@
 import { Component, OnInit } from '@angular/core';
 
 @Component({
-  selector: 'app-typescript-webpack',
-  templateUrl: './typescript-webpack.component.html',
-  styleUrls: ['./typescript-webpack.component.less']
+    selector: 'app-typescript-webpack',
+    templateUrl: './typescript-webpack.component.html',
+    styleUrls: ['./typescript-webpack.component.less'],
+    standalone: false
 })
 export class TypescriptWebpackComponent implements OnInit {
 

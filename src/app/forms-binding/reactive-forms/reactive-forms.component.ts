@@ -5,9 +5,10 @@ import { UntypedFormBuilder , UntypedFormGroup, Validators } from '@angular/form
 import { FormArray } from '@angular/forms';  // type -3
 
 @Component({
-  selector: 'app-reactive-forms',
-  templateUrl: './reactive-forms.component.html',
-  styleUrls: ['./reactive-forms.component.less']
+    selector: 'app-reactive-forms',
+    templateUrl: './reactive-forms.component.html',
+    styleUrls: ['./reactive-forms.component.less'],
+    standalone: false
 })
 export class ReactiveFormsComponent implements OnInit {
 

@@ -1,9 +1,10 @@
 import { Component, OnInit } from '@angular/core';
 
 @Component({
-  selector: 'app-chartcombo',
-  templateUrl: './chartcombo.component.html',
-  styleUrls: ['./chartcombo.component.less']
+    selector: 'app-chartcombo',
+    templateUrl: './chartcombo.component.html',
+    styleUrls: ['./chartcombo.component.less'],
+    standalone: false
 })
 export class ChartcomboComponent implements OnInit {
 

@@ -3,9 +3,10 @@ import { ajax } from 'rxjs/ajax';
 import { map } from 'rxjs/operators'
 
 @Component({
-  selector: 'app-rxjs-http',
-  templateUrl: './rxjs-http.component.html',
-  styleUrls: ['./rxjs-http.component.less']
+    selector: 'app-rxjs-http',
+    templateUrl: './rxjs-http.component.html',
+    styleUrls: ['./rxjs-http.component.less'],
+    standalone: false
 })
 export class RxjsHttpComponent implements OnInit {
 

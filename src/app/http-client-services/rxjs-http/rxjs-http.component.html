@@ -1,10 +1,12 @@
 <p>rxjs-http works!</p>
 
- Http call without httpClient , module using rxjs / ajax 
+Http call without httpClient , module using rxjs / ajax
 
- <div>
-   <h3>{{title}}</h3>
-   <ul *ngFor="let i of data">
+<div>
+  <h3>{{title}}</h3>
+  @for (i of data; track i) {
+    <ul>
       <li>{{i.id}}: {{i.name}}</li>
-   </ul>
+    </ul>
+  }
 </div>
